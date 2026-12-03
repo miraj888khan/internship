@@ -1,0 +1,257 @@
+.fdb-page {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 60px;
+  background-color: #d7d7d7;
+  color: #111111;
+}
+
+.fdb-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #000000;
+  font-weight: 700;
+  text-decoration: none;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.fdb-back-link:hover {
+  color: #444444;
+  text-decoration: underline;
+}
+
+.fdb-header-card {
+  background: #000000;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+}
+
+.fdb-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+}
+
+.fdb-subtitle {
+  color: #c8c8c8;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.fdb-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+@media (max-width: 767px) {
+  .fdb-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.fdb-kpi {
+  background: #ffffff;
+  border: 1.5px solid #111111;
+  border-radius: 10px;
+  padding: 14px 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.fdb-kpi-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #666666;
+}
+
+.fdb-kpi-val {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #000000;
+  margin-top: 4px;
+}
+
+.fdb-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.fdb-tab-btn {
+  border: 1.5px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 8px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fdb-tab-btn.active,
+.fdb-tab-btn:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.fdb-panel {
+  background: #ffffff;
+  border: 1.5px solid #111111;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.fdb-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 991px) {
+  .fdb-filters {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.fdb-input,
+.fdb-select,
+.fdb-textarea {
+  width: 100%;
+  border: 1.5px solid #111111;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  background: #ffffff;
+  color: #111111;
+  font-family: inherit;
+}
+
+.fdb-textarea {
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.88rem;
+  min-height: 92px;
+}
+
+.fdb-table-wrap {
+  overflow-x: auto;
+}
+
+.fdb-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.fdb-table th {
+  background: #111111;
+  color: #ffffff;
+  padding: 10px 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.fdb-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e2e2;
+  vertical-align: middle;
+}
+
+.fdb-table tbody tr {
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.fdb-table tbody tr:hover,
+.fdb-table tbody tr.selected {
+  background: #f0f0f0;
+}
+
+.fdb-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.fdb-badge-drop {
+  background: #e6f4ea;
+  color: #137333;
+}
+
+.fdb-badge-rise {
+  background: #fce8e6;
+  color: #c5221f;
+}
+
+.fdb-badge-flat {
+  background: #eeeeee;
+  color: #444444;
+}
+
+.fdb-score-pill {
+  display: inline-block;
+  background: #000000;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.fdb-chart-box {
+  margin-top: 20px;
+  padding: 18px;
+  background: #f7f7f7;
+  border: 1.5px solid #111111;
+  border-radius: 10px;
+}
+
+.fdb-preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.fdb-preset-btn {
+  background: #efefef;
+  border: 1px solid #111111;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #111111;
+}
+
+.fdb-preset-btn:hover {
+  background: #111111;
+  color: #ffffff;
+}
+
+.fdb-schema-pre {
+  background: #111111;
+  color: #f1f1f1;
+  padding: 18px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  text-align: left;
+  margin: 0;
+}
